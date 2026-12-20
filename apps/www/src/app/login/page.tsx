@@ -41,7 +41,7 @@ export default function HomePage() {
             className="text-sm sm:text-base text-zinc-400 mt-6 max-w-lg mx-auto"
             {...fadeIn(0.25)}
           >
-            We&apos;re no longer sending messages or accepting new accounts.
+            Textfully is no longer available.
             Thank you to everyone who built with us.
           </m.p>
           <m.div
