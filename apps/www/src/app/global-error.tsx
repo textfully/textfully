@@ -10,7 +10,6 @@ import { Home, RotateCw } from "lucide-react";
 import Link from "next/link";
 import clsx from "clsx";
 
-import { logError } from "@/lib/logger";
 
 import "@/styles/globals.css";
 
@@ -25,7 +24,6 @@ export default function GlobalError({
   const [isLoaded, setIsLoaded] = useState(false);
 
   useEffect(() => {
-    logError("Unknown error:", error);
   }, [error]);
 
   useEffect(() => {

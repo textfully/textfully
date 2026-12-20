@@ -1,0 +1,14 @@
+/dashboard /  307
+/dashboard/* /  307
+/login /  307
+/signup /  307
+/auth/* /  307
+/forgot-password /  307
+/reset-password /  307
+/docs /  307
+/docs/* /  307
+/pricing /  307
+/changelog /  307
+/roadmap /  307
+/support /  307
+/feedback /  307
