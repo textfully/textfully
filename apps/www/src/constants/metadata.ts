@@ -1,6 +1,7 @@
 export const defaultMetadata = {
-  title: "Textfully",
-  description: "Textfully has shut down. Thank you to everyone who built with us.",
+  title: "Textfully — The Open Source Twilio Alternative",
+  description:
+    "Textfully makes it easy for developers to send texts. We're the Twilio alternative that is affordable, easy to use, and open source. Get started today for free.",
 };
 
 export const defaultOpenGraph = {

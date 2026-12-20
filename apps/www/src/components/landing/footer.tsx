@@ -18,6 +18,9 @@ interface FooterLink {
 }
 
 interface FooterLinks {
+  developer: FooterLink[];
+  product: FooterLink[];
+  company: FooterLink[];
   legal: FooterLink[];
 }
 
@@ -40,6 +43,25 @@ const SOCIAL_LINKS: SocialLink[] = [
 ];
 
 const FOOTER_LINKS: FooterLinks = {
+  developer: [
+    { href: "/changelog", label: "Changelog" },
+    { href: "/docs/getting-started", label: "Getting Started" },
+    { href: "/docs/api-reference", label: "API Reference" },
+    { href: "/docs/examples", label: "Examples" },
+    { href: "/docs/sdks", label: "SDKs" },
+  ],
+  product: [
+    { href: "/products/messages", label: "Messages" },
+    { href: "/products/phone-numbers", label: "Phone Numbers" },
+    { href: "/products/conversations", label: "Conversations" },
+    { href: "/products/ai-agents", label: "AI Agents" },
+    { href: "/pricing", label: "Pricing" },
+  ],
+  company: [
+    { href: "/blog", label: "Blog" },
+    { href: "/careers", label: "Careers" },
+    { href: "/contact", label: "Contact" },
+  ],
   legal: [
     { href: "/privacy", label: "Privacy Policy" },
     { href: "/terms", label: "Terms of Service" },
