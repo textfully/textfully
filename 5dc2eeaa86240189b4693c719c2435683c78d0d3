@@ -1,0 +1,121 @@
+apps/www/.env.production
+  s_65bc347bea42b3::t_9f1895e7638531 1-2
+apps/www/next-env.d.ts
+  s_65bc347bea42b3::t_71c7a6448652ee 5
+apps/www/next.config.mjs
+  s_65bc347bea42b3::t_763abdc3eb0353 2
+apps/www/out/404.html
+  s_ba6cb31c7f1b28::t_caa63fb73287c3 1-5
+apps/www/out/_next/static/chunks/117-3aec0239b909d780.js
+  s_ba6cb31c7f1b28::t_8da5e197f5f06c 1-2
+apps/www/out/_next/static/chunks/648-36e56775fd0cc03c.js
+  s_ba6cb31c7f1b28::t_c186ab51a28b25 1
+apps/www/out/_next/static/chunks/879-801c5acca1d8d1d2.js
+  s_ba6cb31c7f1b28::t_289c8afd96aac0 1
+apps/www/out/_next/static/chunks/9da6db1e-0f8d505fd1ff5770.js
+  s_ba6cb31c7f1b28::t_dbe833fc5329ff 1
+apps/www/out/_next/static/chunks/app/_not-found/page-8f597edadf264400.js
+  s_ba6cb31c7f1b28::t_578e37e81e5df9 1
+apps/www/out/_next/static/chunks/app/cookies/layout-32b3bce414a35c01.js
+  s_ba6cb31c7f1b28::t_dc38cad2cac9fe 1
+apps/www/out/_next/static/chunks/app/cookies/page-c677214884305997.js
+  s_ba6cb31c7f1b28::t_a6c73aa6eaac27 1
+apps/www/out/_next/static/chunks/app/global-error-d22fb18db5077261.js
+  s_ba6cb31c7f1b28::t_82e52e56e57fb5 1
+apps/www/out/_next/static/chunks/app/layout-c603100fdce02248.js
+  s_ba6cb31c7f1b28::t_41334846867a16 1
+apps/www/out/_next/static/chunks/app/not-found-45119afcb77e6a02.js
+  s_ba6cb31c7f1b28::t_af8862b1dc7726 1
+apps/www/out/_next/static/chunks/app/page-683b59147cbbdc4d.js
+  s_ba6cb31c7f1b28::t_b315aa379389af 1
+apps/www/out/_next/static/chunks/app/privacy/layout-3f7525f5a0a754d6.js
+  s_ba6cb31c7f1b28::t_363926e4fc9ecd 1
+apps/www/out/_next/static/chunks/app/privacy/page-13022074ab8117af.js
+  s_ba6cb31c7f1b28::t_2c6dc1b1d58147 1
+apps/www/out/_next/static/chunks/app/terms/layout-b7c6fcbc11f630f1.js
+  s_ba6cb31c7f1b28::t_1ddef4de9be147 1
+apps/www/out/_next/static/chunks/app/terms/page-aead001666eefcb3.js
+  s_ba6cb31c7f1b28::t_728a23dd5f9169 1
+apps/www/out/_next/static/chunks/fd9d1056-6402681317ea8432.js
+  s_ba6cb31c7f1b28::t_ed70baf9ff2607 1
+apps/www/out/_next/static/chunks/framework-f66176bb897dc684.js
+  s_ba6cb31c7f1b28::t_cb615c961ab38e 1
+apps/www/out/_next/static/chunks/main-096a919159468c08.js
+  s_ba6cb31c7f1b28::t_0449d9c026acf2 1
+apps/www/out/_next/static/chunks/main-app-a97b82334c4c925b.js
+  s_ba6cb31c7f1b28::t_eee96b1a7a3ded 1
+apps/www/out/_next/static/chunks/pages/_app-72b849fbd24ac258.js
+  s_ba6cb31c7f1b28::t_34fa80bb8555b1 1
+apps/www/out/_next/static/chunks/pages/_error-7ba65e1336b92748.js
+  s_ba6cb31c7f1b28::t_b4f453c1f459a9 1
+apps/www/out/_next/static/chunks/polyfills-42372ed130431b0a.js
+  s_ba6cb31c7f1b28::t_d2e42eb9e417a1 1
+apps/www/out/_next/static/chunks/webpack-63234f12962c8ec6.js
+  s_ba6cb31c7f1b28::t_57eb01f9489910 1
+apps/www/out/_next/static/css/3fb98e3639085c16.css
+  s_ba6cb31c7f1b28::t_7c74fca0245032 1
+apps/www/out/_next/static/css/8f70e1cd0296d90a.css
+  s_ba6cb31c7f1b28::t_285cc8fef54456 1
+apps/www/out/_next/static/css/b4b696954f9ab5c3.css
+  s_ba6cb31c7f1b28::t_ce2c9ad9e33753 1-3
+apps/www/out/_next/static/tOQPBpF2RYx-kswbf4Lym/_buildManifest.js
+  s_ba6cb31c7f1b28::t_7433c1bbe6fa9d 1
+apps/www/out/_next/static/tOQPBpF2RYx-kswbf4Lym/_ssgManifest.js
+  s_ba6cb31c7f1b28::t_3deafc7934397c 1
+apps/www/out/_redirects
+  s_65bc347bea42b3::t_df64c4f8d334b1 1-14
+apps/www/out/cookies.html
+  s_ba6cb31c7f1b28::t_6002d693e5ade1 1
+apps/www/out/cookies.txt
+  s_ba6cb31c7f1b28::t_6bbcfef49965a5 1-11
+apps/www/out/index.html
+  s_ba6cb31c7f1b28::t_b785e065d05134 1
+apps/www/out/index.txt
+  s_ba6cb31c7f1b28::t_fcdda683b0f379 1-10
+apps/www/out/privacy.html
+  s_ba6cb31c7f1b28::t_69a27801c0bc57 1
+apps/www/out/privacy.txt
+  s_ba6cb31c7f1b28::t_b66d2292f80b93 1-11
+apps/www/out/terms.html
+  s_ba6cb31c7f1b28::t_287ebdf546b449 1
+apps/www/out/terms.txt
+  s_ba6cb31c7f1b28::t_dd8f144ecd1a73 1-11
+apps/www/package-lock.json
+  s_65bc347bea42b3::t_78d1b761cde260 20,313,315-320,323-329,331-336,339-345,347-352,355-361,363-368,371-372,375-376,379,382-383,385-386,389-390,393-394,396-397,400-401,403-405,408-410,412-416,419-423,451,456,465,1222
+apps/www/package.json
+  s_65bc347bea42b3::t_f6c9527a7612a0 24
+apps/www/public/_redirects
+  s_65bc347bea42b3::t_9dd7ac41b22ebf 1-14
+apps/www/src/app/page.tsx
+  s_65bc347bea42b3::t_3724160d7d269c 8-10,13-17,23-30,32-46,48-49,51-57,59-63
+apps/www/src/components/landing/nav-bar.tsx
+  s_65bc347bea42b3::t_a9fb247185893e 35-38,40-42,44,46
+apps/www/src/constants/metadata.ts
+  s_65bc347bea42b3::t_e624ab8d64aa92 2-3
+apps/www/src/providers/ContextProvider.tsx
+  s_65bc347bea42b3::t_76fadc8ff7f4bb 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5dc2eeaa86240189b4693c719c2435683c78d0d3",
+  "prompts": {},
+  "sessions": {
+    "s_65bc347bea42b3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "de51034f-362c-43ca-ab50-8e7560c67c33",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Allen Lin <allenlinsh@gmail.com>"
+    },
+    "s_ba6cb31c7f1b28": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2908c-a498-7b30-8158-71f1724f23c5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Allen Lin <allenlinsh@gmail.com>"
+    }
+  }
+}
