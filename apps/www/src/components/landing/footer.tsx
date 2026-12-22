@@ -18,7 +18,6 @@ interface FooterLink {
 }
 
 interface FooterLinks {
-  developer: FooterLink[];
   product: FooterLink[];
   company: FooterLink[];
   legal: FooterLink[];
@@ -43,19 +42,13 @@ const SOCIAL_LINKS: SocialLink[] = [
 ];
 
 const FOOTER_LINKS: FooterLinks = {
-  developer: [
-    { href: "/changelog", label: "Changelog" },
-    { href: "/docs/getting-started", label: "Getting Started" },
-    { href: "/docs/api-reference", label: "API Reference" },
-    { href: "/docs/examples", label: "Examples" },
-    { href: "/docs/sdks", label: "SDKs" },
-  ],
   product: [
     { href: "/products/messages", label: "Messages" },
     { href: "/products/phone-numbers", label: "Phone Numbers" },
     { href: "/products/conversations", label: "Conversations" },
     { href: "/products/ai-agents", label: "AI Agents" },
     { href: "/pricing", label: "Pricing" },
+    { href: "/changelog", label: "Changelog" },
   ],
   company: [
     { href: "/blog", label: "Blog" },
@@ -92,7 +85,7 @@ export const Footer = () => {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 w-full sm:flex-1">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 w-full sm:flex-1">
             {Object.entries(FOOTER_LINKS).map(([section, links]) => (
               <div key={section}>
                 <h3 className="font-[550] mb-4 font-general capitalize">

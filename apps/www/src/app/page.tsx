@@ -11,7 +11,6 @@ import { NavBar } from "@/components/landing/nav-bar";
 import { PhoneNotifications } from "@/components/landing/phone-notifications";
 import { cn } from "@/lib/utils";
 import { motion as m } from "framer-motion";
-import { Play } from "lucide-react";
 import Link from "next/link";
 import React, { useState, useEffect } from "react";
 
@@ -87,14 +86,7 @@ const languages: Language[] = [
   { id: "restapi", name: "REST API", icon: <RestAPI /> },
 ];
 
-interface Feature {
-  title: string;
-  description: string;
-  cta: string;
-  link: string;
-}
-
-const features: Feature[] = [
+const features = [
   {
     title: "Quick Setup",
     description:
@@ -105,8 +97,6 @@ const features: Feature[] = [
   {
     title: "Native iMessage Support",
     description: "Send blue bubble messages with full iMessage features.",
-    cta: "Learn more",
-    link: "/docs",
   },
   {
     title: "Affordable Pricing",
@@ -119,8 +109,6 @@ const features: Feature[] = [
     title: "Built for Developers",
     description:
       "Our SDK supports Python, Node.js, and other popular languages.",
-    cta: "Go to Docs",
-    link: "/docs",
   },
   {
     title: "Fast Compliance",
@@ -136,16 +124,6 @@ const features: Feature[] = [
     cta: "Learn more",
     link: "/products",
   },
-];
-
-interface CTA {
-  name: string;
-  link: string;
-}
-
-const ctas: CTA[] = [
-  { name: "View Docs", link: "/docs" },
-  { name: "Get Started", link: "/dashboard" },
 ];
 
 export default function HomePage() {
@@ -210,18 +188,12 @@ export default function HomePage() {
               <div className="inset-0 absolute element-dark !rounded-xl">
                 <div className="inset-0 absolute element opacity-10 !rounded-[11px]"></div>
               </div>
-              <div className="w-full flex justify-between items-center h-10 px-4 pr-1.5">
+              <div className="w-full flex items-center h-10 px-4">
                 <div className="flex gap-x-1.5 items-center">
                   <div className="w-2 h-2 rounded-full bg-red-400" />
                   <div className="w-2 h-2 rounded-full bg-yellow-400" />
                   <div className="w-2 h-2 rounded-full bg-green-400" />
                 </div>
-                <Link href="/docs">
-                  <button className="px-3 py-1.5 mt-0.5 hover:bg-white/5 transition rounded-lg flex gap-x-1.5 items-center">
-                    <Play className="w-3 h-3 fill-[#838284] stroke-[#838284]" />
-                    <span className="text-xs font-medium">Try it Out</span>
-                  </button>
-                </Link>
               </div>
               <div className="w-full h-px bg-zinc-900 z-30 relative"></div>
               <div className="w-full flex px-0.5">
@@ -280,6 +252,7 @@ export default function HomePage() {
             const isEven = index % 2 === 0;
             return (
               <div
+                key={card.title}
                 className={cn(
                   "w-full max-w-md flex flex-col relative",
                   isEven ? "mr-auto" : "ml-auto"
@@ -300,7 +273,6 @@ export default function HomePage() {
                   ></div>
                 </div>
                 <div
-                  key={card.title}
                   className={cn(
                     "shared bg-white/5 flex w-full flex-col rounded-xl px-6 py-3.5 pt-[18px]",
                     isEven ? "received" : "sent"
@@ -309,19 +281,20 @@ export default function HomePage() {
                   <h3 className="text-[16px] text-white font-semibold mb-1">
                     {card.title}
                   </h3>
-                  <p className="text-white text-[15px] mb-2 opacity-80">
+                  <p className="text-white text-[15px] opacity-80">
                     {card.description}
                   </p>
-                  <Link href={card.link} className="w-fit">
-                    <p
+                  {card.link && (
+                    <Link
+                      href={card.link}
                       className={cn(
-                        "font-semibold text-sm hover:brightness-110",
+                        "w-fit mt-2 font-semibold text-sm hover:brightness-110",
                         isEven ? "text-primary" : "text-sky-200"
                       )}
                     >
                       {card.cta}
-                    </p>
-                  </Link>
+                    </Link>
+                  )}
                 </div>
                 <div className="w-full h-4 flex justify-end items-center mt-2">
                   <p
@@ -347,18 +320,13 @@ export default function HomePage() {
         <p className="text-sm sm:text-base text-zinc-400 mb-6">
           Ditch Twilio and build faster with Textfully.
         </p>
-        <div className="flex justify-center gap-x-4 message-list">
-          {ctas.map((cta, index) => (
-            <a
-              key={cta.name}
-              href={cta.link}
-              className={`px-4 py-2.5 small shared rounded-full !text-white font-medium text-sm leading-none ${
-                index === 0 ? "bg-white received" : "sent"
-              }`}
-            >
-              <p>{cta.name}</p>
-            </a>
-          ))}
+        <div className="flex justify-center message-list">
+          <a
+            href="/dashboard"
+            className="px-4 py-2.5 small shared rounded-full !text-white font-medium text-sm leading-none sent"
+          >
+            <p>Get Started</p>
+          </a>
         </div>
       </div>
       <Footer />

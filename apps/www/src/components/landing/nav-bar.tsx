@@ -13,10 +13,7 @@ interface NavItem {
   link: string;
 }
 
-const navItems: NavItem[] = [
-  { name: "Docs", link: "/docs" },
-  { name: "Pricing", link: "/pricing" },
-];
+const navItems: NavItem[] = [{ name: "Pricing", link: "/pricing" }];
 
 interface NavBarProps {
   shouldAnimate?: boolean;

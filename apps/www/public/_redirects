@@ -4,8 +4,6 @@
 /auth/* /login 307
 /forgot-password /login 307
 /reset-password /login 307
-/docs https://docs.textfully.dev 307
-/docs/* https://docs.textfully.dev 307
 /changelog https://textfully.featurebase.app/changelog 307
 /roadmap https://textfully.featurebase.app/roadmap 307
 /support https://textfully.featurebase.app/help 307
