@@ -1,0 +1,19 @@
+apps/www/src/constants/metadata.ts
+  s_0b08e41c3b4b8d::t_c1b01213377bd9 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "534e6bae6a4b04cacd5b9f093d2ad63b00313e96",
+  "prompts": {},
+  "sessions": {
+    "s_0b08e41c3b4b8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fb8-c3dc-7650-a6d3-7316e4ade2e8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Allen Lin <allenlinsh@gmail.com>"
+    }
+  }
+}
